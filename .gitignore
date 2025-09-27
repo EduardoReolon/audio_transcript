@@ -1,0 +1,5 @@
+venv/
+/audios_entrada/*
+!/audios_entrada/.gitkeep
+/transcricoes_saida/*
+!/transcricoes_saida/.gitkeep
